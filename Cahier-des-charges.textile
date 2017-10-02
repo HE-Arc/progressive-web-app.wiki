@@ -1,0 +1,86 @@
+h1. Cahier des charges
+
+h2. Informations
+
+*Nom de l'application :* NextStop
+*Type de site :* Application mobile
+*Cible du site :* Clients CFF
+*But de l’application :* Permettre aux utilisateurs d’être informés par le biais de notifications push sur les perturbations impactant le trafic ferroviaire (CFF) qui les intéresse.
+*Objectif initial :* Réaliser une application web respectant les concepts et principes proposés par les Progressive Web App.
+*Enseignant responsable du suivi :* Grunenwald David
+
+h2. Description du projet
+
+L’application web permettra aux utilisateurs de s’abonner à un certain nombre de trajets ferroviaires et d’être informé grâce à des notifications push lors de perturbations (retards, changements de voie …).
+
+Cette application fonctionnera sur tout type de périphérique (Responsive Design), mais sera avant tout prévue pour une utilisation mobile. Celle-ci sera installable et disposera de temps de réponse rapide grâce à la mise en cache d’informations ainsi qu’une optimisation en ce sens. Le système de cache permettra également de consulter les différents trajets auxquels l’utilisateur est abonné sans connexion Internet. 
+
+L’abonnement à un trajet permet de suivre son évolution (selon les informations fournies par les CFF), mais également de disposer de toutes les informations nécessaires pour voyager hors connexion. L’utilisateur aura la possibilité d’activer ou désactiver l’envoi de notifications par trajets enregistré.
+
+Le système sera renseigné à partir du web service mis en place par search.ch donnant accès à un service de requête permettant d’obtenir les informations voulues sur les trajets désirés au format Json.
+
+L’utilisateur pourra faire usage de l’application sans s’inscrire et bénéficier du fonctionnement complet. Les paramètres et trajets des utilisateurs sauvages seront tout de même stockés en local sur le périphérique. _(Bonus)_ Toutefois, un utilisateur inscrit aura l’avantage de voir ses abonnements sauvegardés en ligne et donc de pouvoir se connecter tout en retrouvant ses trajets personnels depuis des périphériques différents.
+
+h2. Maquette visuelle
+
+!https://image.noelshack.com/fichiers/2017/40/1/1506973247-maquette-v1-2.png(Maquette Nextstop)!
+
+h2. Fonctionnalités
+
+h3. PWA
+
+* Donne l’impression d’utiliser une application native
+* Fonctionne correctement sur tous les navigateurs récents
+* Responsive design pour adaptation sur tout type de périphériques
+* Ergonomie étudiée avant tout pour l’usage mobile
+* Mise en cache pour gain de temps et usage hors ligne
+* Utilisable avec une basse connexion réseau
+* Indication si usage hors réseau
+* Réponds rapidement aux interactions utilisateur
+* Usage d’animations accompagnant les actions utilisateur 
+* Installable sur l’écran d’accueil
+* Affichage d’une bannière d’installation
+* Affichage plein écran une fois installée et retrait de la bannière d’installation
+* Envoi de notifications push pour informer l’utilisateur
+* Usage du protocole HTTPS (sécurité, service workers …)
+
+h3. Général
+
+* Design simple et épuré dans l’idée du style des horaires proposés sur le site CFF
+* Édition des paramètres
+* Recherche d’un trajet et abonnement à celui-ci
+* Affichages et mise à jour des trajets enregistrés
+* Consulter les informations pour un trajet enregistré
+* Activer/désactiver les notifications pour un trajet ou pour tous les trajets
+* Supprimer/modifier un trajet enregistré
+* **Inscription, connexion, déconnexion
+* **Site multilingue (Français, allemand, anglais)
+
+h3. Informations CFF
+
+* Respecter la limite de requêtes imposée par search.ch (1000 par jour)
+* Savoir quand envoyer les requêtes et lesquelles
+* Gérer l’envoi des requêtes
+* Récupérer et interpréter les résultats des requêtes
+* Repérer les perturbations ferroviaires
+* Générer les notifications push en cas de détection de perturbations
+
+*Les éléments marqués d’une double étoile seront implémentés en bonus s’il reste assez de temps en fin de projet.*
+
+h2. Milestones (sans dates pour l'instant)
+
+* Validation du cahier des charges
+* Validation du planning
+* Sélection et recherche d’outils/ frameworks / bibliothèques
+* Mise en place d’une interface basique sans fonctionnalités (shell / cache / manifeste…)
+* Implémentation de la fonctionnalité d’ajout/suppression de trajets
+* Implémentation du système de scan automatique des trajets (web services) et traitement des informations reçues en retour
+* Mise en place du système de notifications (service worker)
+* Gestion des paramètres utilisateurs
+* Adaptation du contenu pour différents formats (media queries)
+* Tests sur périphériques et navigateurs
+
+
+
+
+
