@@ -1,6 +1,4 @@
-h1. Cahier des charges
-
-h2. Informations
+h1. Informations
 
 *Nom de l'application :* NextStop
 *Type de site :* Application mobile
@@ -9,7 +7,7 @@ h2. Informations
 *Objectif initial :* Réaliser une application web respectant les concepts et principes proposés par les Progressive Web App.
 *Enseignant responsable du suivi :* Grunenwald David
 
-h2. Description du projet
+h1. Description du projet
 
 L’application web permettra aux utilisateurs de s’abonner à un certain nombre de trajets ferroviaires et d’être informé grâce à des notifications push lors de perturbations (retards, changements de voie …).
 
@@ -21,13 +19,13 @@ Le système sera renseigné à partir du web service mis en place par search.ch 
 
 L’utilisateur pourra faire usage de l’application sans s’inscrire et bénéficier du fonctionnement complet. Les paramètres et trajets des utilisateurs sauvages seront tout de même stockés en local sur le périphérique. _(Bonus)_ Toutefois, un utilisateur inscrit aura l’avantage de voir ses abonnements sauvegardés en ligne et donc de pouvoir se connecter tout en retrouvant ses trajets personnels depuis des périphériques différents.
 
-h2. Maquette visuelle
+h1. Maquette visuelle
 
 !https://image.noelshack.com/fichiers/2017/40/1/1506973247-maquette-v1-2.png(Maquette Nextstop)!
 
-h2. Fonctionnalités
+h1. Fonctionnalités
 
-h3. PWA
+h2. PWA
 
 * Donne l’impression d’utiliser une application native
 * Fonctionne correctement sur tous les navigateurs récents
@@ -44,7 +42,7 @@ h3. PWA
 * Envoi de notifications push pour informer l’utilisateur
 * Usage du protocole HTTPS (sécurité, service workers …)
 
-h3. Général
+h2. Général
 
 * Design simple et épuré dans l’idée du style des horaires proposés sur le site CFF
 * Édition des paramètres
@@ -56,7 +54,7 @@ h3. Général
 * **Inscription, connexion, déconnexion
 * **Site multilingue (Français, allemand, anglais)
 
-h3. Informations CFF
+h2. Informations CFF
 
 * Respecter la limite de requêtes imposée par search.ch (1000 par jour)
 * Savoir quand envoyer les requêtes et lesquelles
@@ -67,7 +65,7 @@ h3. Informations CFF
 
 *Les éléments marqués d’une double étoile seront implémentés en bonus s’il reste assez de temps en fin de projet.*
 
-h2. Milestones (sans dates pour l'instant)
+h1. Milestones (sans dates pour l'instant)
 
 * Validation du cahier des charges
 * Validation du planning
