@@ -1,7 +1,7 @@
 Une PWA est une web app qui offre les avantages d'une application native (installable, navigation, rapidité, disponibilité offline, ...), sans ses inconvénients (1 développement par OS, nécessité d'avoir un compte, obligation de passer par un store, occupation mémoire, mise à jour à la charge de l'utilisateur, ...).
 
 Plus d'infos : "https://en.wikipedia.org/wiki/Progressive_web_app":https://en.wikipedia.org/wiki/Progressive_web_app
-Des exemples : "https://pwa.rocks/ ou https://pwa-directory.appspot.com/":https://pwa.rocks/ ou https://pwa-directory.appspot.com/
+Des exemples : "https://pwa.rocks/ ou https://pwa-directory.appspot.com/":https://pwa.rocks/ ou "https://pwa-directory.appspot.com/":https://pwa-directory.appspot.com/
 
 L'objectif de ce projet est de se familiariser avec cette technologie en développant une application simple (tic tac toe, comparateur prix carburant, galerie photo, consultation "inventaire ingénierie":https://inventory.ing.he-arc.ch/ , ...) et fonctionnant sous Android, iOS, Windows 10 mobile, Chrome et Firefox.
 
