@@ -1,6 +1,6 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *20.5* | *Total* | |
-| *Sem. 40* |=. *2.0* | *Sous-total* | |
+|  |=. *21* | *Total* | |
+| *Sem. 40* |=. *2.5* | *Sous-total* | |
 | 02.10.2017 |=. 1.5 | Passage de Redmine à GitHub et Création d'un repository | Migration des données (wiki) depuis la forge Redmine sur un GitHub et création d'un repository dans le groupe de l'école |
 | 02.10.2017 |=. 1 | Mise au point sur l'avancée du projet | 3ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Discussion sur le passage de Redmine à GitHub</li><li>Révision du journal de travail</li><li>Mise au point sur l'utilisation éventuelle de Vue.js et sa justification dans le rapport de projet</li></ul>|
 | *Sem. 39* |=. *8.0* | *Sous-total* | |
