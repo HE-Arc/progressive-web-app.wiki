@@ -1,5 +1,3 @@
-h1. Journal de travail
-
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *20.5* | *Total* | |
 | *Sem. 40* |=. *2.0* | *Sous-total* | |
