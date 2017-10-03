@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *24* | *Total* | |
-| *Sem. 40* |=. *5.5* | *Sous-total* | |
+|  |=. *25* | *Total* | |
+| *Sem. 40* |=. *6.5* | *Sous-total* | |
+| 03.10.2017 |=. 1 | Rédaction rapport | Rédaction du chapitre sur le choix du Framework JS |
 | 03.10.2017 |=. 1.5 | Tutoriel PWA | Suite et analyse du tutoriel "My First PWA":https://codelabs.developers.google.com/codelabs/your-first-pwapp/ débuté auparavant. [2/?] |
 | 03.10.2017 |=. 1.5 | Préparation du rapport | <ul><li>Révision des directives de TA.</li><li>Création du rapport basé sur le modèle du cahier des charges</li><li>Mise en place de la structure de titre principale</li><li>Création du .gitignore et push du pdf</li></ul>|
 | 02.10.2017 |=. 1.5 | Passage de Redmine à GitHub et Création d'un repository | Migration des données (wiki) depuis la forge Redmine sur un GitHub et création d'un repository dans le groupe de l'école |
