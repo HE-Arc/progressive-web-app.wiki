@@ -65,18 +65,21 @@ h2. Informations CFF
 
 *Les éléments marqués d’une double étoile seront implémentés en bonus s’il reste assez de temps en fin de projet.*
 
-h1. Milestones (sans dates pour l'instant)
+h1. Milestones
+
+Planification complète disponible ici : [[Planification]]
 
 * Validation du cahier des charges
 * Validation du planning
 * Sélection et recherche d’outils/ frameworks / bibliothèques
 * Mise en place d’une interface basique sans fonctionnalités (shell / cache / manifeste…)
 * Implémentation de la fonctionnalité d’ajout/suppression de trajets
-* Implémentation du système de scan automatique des trajets (web services) et traitement des informations reçues en retour
+* Implémentation du système de mise à jour des informations des trajets ainsi que du système de cache pour les trajets
 * Mise en place du système de notifications (service worker)
-* Gestion des paramètres utilisateurs
 * Adaptation du contenu pour différents formats (media queries)
-* Tests sur périphériques et navigateurs
+* Tests sur périphériques, navigateurs, OS
+
+
 
 
 
