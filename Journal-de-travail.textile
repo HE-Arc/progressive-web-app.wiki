@@ -1,7 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *32* | *Total* | |
 | *Sem. 41* |=. *3* | *Sous-total* | |
-| 15.10.2017 |=. 2 | Formation Vue.js| Formation à Vue.js sur "Laracasts.com":https://laracasts.com/series/learn-vue-2-step-by-step (parties 11 à 18, +26) |
+| 15.10.2017 |=. 2 | Formation Vue.js| <ul><li>Formation à Vue.js sur "Laracasts.com":https://laracasts.com/series/learn-vue-2-step-by-step (parties 11 à 18, +26)</li><li>Début du "Guide officiel Vue.js":https://vuejs.org/v2/guide/</li></ul> |
 | 14.10.2017 |=. 1 | Formation Vue.js| Formation à Vue.js sur "Laracasts.com":https://laracasts.com/series/learn-vue-2-step-by-step (parties 1 à 11) |
 | *Sem. 40* |=. *10.5* | *Sous-total* | |
 | 07.10.2017 |=. 2 | Planification | Mise en place de la planification du projet |
