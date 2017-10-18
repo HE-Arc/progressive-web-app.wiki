@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *37* | *Total* | |
-| *Sem. 41* |=. *4* | *Sous-total* | |
+|  |=. *39.5* | *Total* | |
+| *Sem. 41* |=. *6.5* | *Sous-total* | |
+| 18.10.2017 |=. 2.5 | Création du shell | <ul><li>Démarrage d'un tutoriel sur "blog.sicara.com":https://blog.sicara.com/a-progressive-web-application-with-vue-js-webpack-material-design-part-1-c243e2e6e402</li><li>Création d'une interface avec "Material Design Lite":https://getmdl.io/</li><li>Tests sur mobile avec "Ngrok":https://ngrok.com/</li></ul> |
 | 17.10.2017 |=. 3 | Formation Vue.js | Suite et fin du "Guide officiel Vue.js":https://vuejs.org/v2/guide/ (partie "Essentials") |
 | 16.10.2017 |=. 1 | Mise au point sur l'avancée du projet | 4ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Planification *[Validée]*</li><li>Discussions sur les prochaines étapes du projet</li><li>Mise au point sur l'utilisation de Vue.js (formation) avec un template PWA</li></ul>|
 | *Sem. 41* |=. *4* | *Sous-total* | |
