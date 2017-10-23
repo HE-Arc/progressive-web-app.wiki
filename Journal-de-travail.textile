@@ -1,6 +1,6 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *43.5* | *Total* | |
-| *Sem. 41* |=. *10.5* | *Sous-total* | |
+| *Sem. 42* |=. *10.5* | *Sous-total* | |
 | 21.10.2017 |=. 3 | Precache du shell | <ul><li>Mise en place du cache shell avec "sw-preache-webpack-plugin":https://www.npmjs.com/package/sw-precache-webpack-plugin</li><li>Test du service-worker avec "serve":https://www.npmjs.com/package/serve et les outils dev Google pour la fonctionnalité du cache offline</li><li>Premier test sur "Lighthouse":https://developers.google.com/web/tools/lighthouse/ afin d'évaluer la base du projet. ("Rapport HTML ou JSON":https://github.com/HE-Arc/progressive-web-app/tree/master/Rapport/Lighthouse_reports/21.10.2017)</li></ul> |
 | 18.10.2017 |=. 1 | Création du shell | Mise à jour des noms dans l'application (NextStop), ajout d'icones (favion, iconapp, ...) et du routing sur les liens |
 | 17.10.2017 |=. 2.5 | Création du shell | <ul><li>Démarrage d'un tutoriel sur "blog.sicara.com":https://blog.sicara.com/a-progressive-web-application-with-vue-js-webpack-material-design-part-1-c243e2e6e402</li><li>Démarrage du projet à partir du "Template PWA de Vue.js":https://github.com/vuejs-templates/pwa</li><li>Création d'une interface avec "Material Design Lite":https://getmdl.io/</li><li>Tests sur mobile avec "Ngrok":https://ngrok.com/</li></ul> |
