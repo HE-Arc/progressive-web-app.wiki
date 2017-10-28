@@ -1,5 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *43.5* | *Total* | |
+| *Sem. 43* |=. *2* | *Sous-total* | |
+| 24.10.2017 |=. 1 | Formation offline first | Lecture d'un "article":https://developers.google.com/web/fundamentals/instant-and-offline/offline-cookbook/ sur les différentes manière d'appréhender le caching d'une PWA |
+| 23.10.2017 |=. 1 | Mise au point sur l'avancée du projet | 5ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Présentation du shell réalisé</li><li>Présentation des nouveaux outils utilisés</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
 | *Sem. 42* |=. *10.5* | *Sous-total* | |
 | 21.10.2017 |=. 3 | Precache du shell | <ul><li>Mise en place du cache shell avec "sw-preache-webpack-plugin":https://www.npmjs.com/package/sw-precache-webpack-plugin</li><li>Test du service-worker avec "serve":https://www.npmjs.com/package/serve et les outils dev Google pour la fonctionnalité du cache offline</li><li>Premier test sur "Lighthouse":https://developers.google.com/web/tools/lighthouse/ afin d'évaluer la base du projet. ("Rapport HTML ou JSON":https://github.com/HE-Arc/progressive-web-app/tree/master/Rapport/Lighthouse_reports/21.10.2017)</li></ul> |
 | 18.10.2017 |=. 1 | Création du shell | Mise à jour des noms dans l'application (NextStop), ajout d'icones (favion, iconapp, ...) et du routing sur les liens |
