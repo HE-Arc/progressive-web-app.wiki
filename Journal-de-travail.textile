@@ -1,6 +1,6 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *52.5* | *Total* | |
-| *Sem. 43* |=. *2* | *Sous-total* | |
+| *Sem. 43* |=. *9* | *Sous-total* | |
 | 28.10.2017 |=. 7 | Formulaire d'ajout de trajet | <ul><li>Renseignement sur les différences entre  "MDL":https://getmdl.io/ et "MDC:web":https://material.io/components/web/</li><li>Étude des composants de MDL</li><li>Création d'un formulaire basique</li><li>Faire fonctionner les composants MDL avec Vue.js (pour SPA)</li><li>Étude des exemples proposés par cette "API":https://transport.opendata.ch/examples/</li></ul> |
 | 24.10.2017 |=. 1 | Formation offline first | Lecture d'un "article":https://developers.google.com/web/fundamentals/instant-and-offline/offline-cookbook/ sur les différentes manières d'appréhender le caching d'une PWA |
 | 23.10.2017 |=. 1 | Mise au point sur l'avancée du projet | 5ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Présentation du shell réalisé</li><li>Présentation des nouveaux outils utilisés</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
