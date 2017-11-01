@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *59.5* | *Total* | |
-| *Sem. 44* |=. *7* | *Sous-total* | |
+|  |=. *62* | *Total* | |
+| *Sem. 44* |=. *9.5* | *Sous-total* | |
+| 1.11.2017 |=. 2.5 | Résultats recherche | <ul><li>Envoi de la requête correspondante aux informations données</li><li>Récupération et affichage des résultats</li><li>Résultats affichés dans un tableau avec checkboxes</li></ul> |
 | 31.10.2017 |=. 6 | Autocomplete sur stations | <ul><li>Installation de jQuery dans l'appli</li><li>Mise en place de l'auto-complétion de stations dans l'ajout d'un nouveau trajet favori. Première tentative par jQuery-UI puis directement avec un composant Vue.</li><li>Utilisation d'un "composant Vue d'autocomplete":https://www.npmjs.com/package/vue2-autocomplete-js</li></ul> |
 | 30.10.2017 |=. 1 | Mise au point sur l'avancée du projet | 6ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation des nouveaux outils utilisés</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
 | *Sem. 43* |=. *9* | *Sous-total* | |
