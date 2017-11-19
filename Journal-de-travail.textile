@@ -1,5 +1,9 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *66* | *Total* | |
+|  |=. *74.5* | *Total* | |
+| *Sem. 46* |=. *8.5* | *Sous-total* | |
+| 07.11.2017 |=. 7.5 | Recherches et apprentissage ServiceWorkers et IndexedDB | <ul><li>Étude sur les outils possibles pour le stockage des données, voir cet "article":https://medium.com/dev-channel/offline-storage-for-progressive-web-apps-70d52695513c et "celui-ci":https://jakearchibald.com/2014/offline-cookbook/</li><li>Fonctionne avec quels navigateurs ?
+ "Services Workers":https://jakearchibald.github.io/isserviceworkerready/ et "IndexedDB":https://caniuse.com/#search=indexeddb</li><li>Réalisation de l' "énorme tutorial":https://www.udacity.com/course/offline-web-applications--ud899 sur les Service Workers et IndexedBD proposé par Google sur Udacity.com et présentant la réalisation d'une app offline first</li></ul> |
+| 13.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 6ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
 | *Sem. 45* |=. *4* | *Sous-total* | |
 | 07.11.2017 |=. 3 | Amélioration recherche trajets | <ul><li>Mise à jour du tableau de résultats pour plusieurs recherches consécutives</li><li>Récupération des trajets sélectionnés dans la liste par l'utilisateur</li><li>Les checkboxes sont cochables sur clic de la ligne complète</li></ul> |
 | 06.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 7ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation du système de recherche de trajets</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
