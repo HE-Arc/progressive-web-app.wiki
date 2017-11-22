@@ -1,5 +1,9 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *74.5* | *Total* | |
+|  |=. *83* | *Total* | |
+| *Sem. 47* |=. *8.5* | *Sous-total* | |
+| 23.11.2017 |=. 2 | Utilisation d'IDB | <ul><li>Recherche de solution pour intégrer et utiliser IDB dans Vue</li><li>Utilisation de "vue-idb":https://github.com/ddgll/vue-idb</li><li>Mise en place du code permettant de sauvegarder les trajets et les afficher dans home</li></ul> |
+| 23.11.2017 |=. 2 | Snackbars et IndexedDB | <ul><li>Suite du travail avec les snackbars et services worker</li><li>Début des recherches pour utiliser IndexedDB dans Vue</li></ul> |
+| 22.11.2017 |=. 4.5 | Snackbars avec service worker | Utilisation des services worker afin d'afficher des informations sous forme de "snackbar":https://getmdl.io/components/index.html#snackbar-section : <ul><li>Online / Offline</li><li>New content ready (update)</li><li>Ready to work offline</li></ul> |
 | *Sem. 46* |=. *8.5* | *Sous-total* | |
 | 07.11.2017 |=. 7.5 | Recherches et apprentissage ServiceWorkers et IndexedDB | <ul><li>Étude sur les outils possibles pour le stockage des données, voir cet "article":https://medium.com/dev-channel/offline-storage-for-progressive-web-apps-70d52695513c et "celui-ci":https://jakearchibald.com/2014/offline-cookbook/</li><li>Fonctionne avec quels navigateurs ?
  "Services Workers":https://jakearchibald.github.io/isserviceworkerready/ et "IndexedDB":https://caniuse.com/#search=indexeddb</li><li>Réalisation de l' "énorme tutorial":https://www.udacity.com/course/offline-web-applications--ud899 sur les Service Workers et IndexedBD proposé par Google sur Udacity.com et présentant la réalisation d'une app offline first</li></ul> |
