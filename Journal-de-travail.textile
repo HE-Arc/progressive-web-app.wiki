@@ -1,13 +1,15 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *83* | *Total* | |
-| *Sem. 47* |=. *8.5* | *Sous-total* | |
-| 23.11.2017 |=. 2 | Utilisation d'IDB | <ul><li>Recherche de solution pour intégrer et utiliser IDB dans Vue</li><li>Utilisation de "vue-idb":https://github.com/ddgll/vue-idb</li><li>Mise en place du code permettant de sauvegarder les trajets et les afficher dans home</li></ul> |
-| 23.11.2017 |=. 2 | Snackbars et IndexedDB | <ul><li>Suite du travail avec les snackbars et services worker</li><li>Début des recherches pour utiliser IndexedDB dans Vue</li></ul> |
-| 22.11.2017 |=. 4.5 | Snackbars avec service worker | Utilisation des services worker afin d'afficher des informations sous forme de "snackbar":https://getmdl.io/components/index.html#snackbar-section : <ul><li>Online / Offline</li><li>New content ready (update)</li><li>Ready to work offline</li></ul> |
+|  |=. *91* | *Total* | |
+| *Sem. 47* |=. *16.5* | *Sous-total* | |
+| 26.11.2017 |=. 7 | Affichage des trajets | <ul><li>Mise en place d'un accordéon pour l'affichage</li><li>Triage des trajets (via un tab JSON) d'abord par ville de départ-arrivée et ensuite par heure de départ</li><li>Passage du tableau d'informations JSON et enregistrement dans IDB</li></ul>|
+| 22.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 9ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
+| 22.11.2017 |=. 2 | Utilisation d'IDB | <ul><li>Recherche de solution pour intégrer et utiliser IDB dans Vue</li><li>Utilisation de "vue-idb":https://github.com/ddgll/vue-idb</li><li>Mise en place du code permettant de sauvegarder les trajets et les afficher dans home</li></ul> |
+| 22.11.2017 |=. 2 | Snackbars et IndexedDB | <ul><li>Suite du travail avec les snackbars et services worker</li><li>Début des recherches pour utiliser IndexedDB dans Vue</li></ul> |
+| 21.11.2017 |=. 4.5 | Snackbars avec service worker | Utilisation des services worker afin d'afficher des informations sous forme de "snackbar":https://getmdl.io/components/index.html#snackbar-section : <ul><li>Online / Offline</li><li>New content ready (update)</li><li>Ready to work offline</li></ul> |
 | *Sem. 46* |=. *8.5* | *Sous-total* | |
 | 07.11.2017 |=. 7.5 | Recherches et apprentissage ServiceWorkers et IndexedDB | <ul><li>Étude sur les outils possibles pour le stockage des données, voir cet "article":https://medium.com/dev-channel/offline-storage-for-progressive-web-apps-70d52695513c et "celui-ci":https://jakearchibald.com/2014/offline-cookbook/</li><li>Fonctionne avec quels navigateurs ?
  "Services Workers":https://jakearchibald.github.io/isserviceworkerready/ et "IndexedDB":https://caniuse.com/#search=indexeddb</li><li>Réalisation de l' "énorme tutorial":https://www.udacity.com/course/offline-web-applications--ud899 sur les Service Workers et IndexedBD proposé par Google sur Udacity.com et présentant la réalisation d'une app offline first</li></ul> |
-| 13.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 6ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
+| 13.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 8ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
 | *Sem. 45* |=. *4* | *Sous-total* | |
 | 07.11.2017 |=. 3 | Amélioration recherche trajets | <ul><li>Mise à jour du tableau de résultats pour plusieurs recherches consécutives</li><li>Récupération des trajets sélectionnés dans la liste par l'utilisateur</li><li>Les checkboxes sont cochables sur clic de la ligne complète</li></ul> |
 | 06.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 7ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation du système de recherche de trajets</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
