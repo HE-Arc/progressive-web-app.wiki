@@ -1,7 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *91* | *Total* | |
-| *Sem. 47* |=. *16.5* | *Sous-total* | |
-| 26.11.2017 |=. 7 | Affichage des trajets | <ul><li>Mise en place d'un accordéon pour l'affichage</li><li>Triage des trajets (via un tab JSON) d'abord par ville de départ-arrivée et ensuite par heure de départ</li><li>Passage du tableau d'informations JSON et enregistrement dans IDB</li></ul>|
+|  |=. *91.5* | *Total* | |
+| *Sem. 47* |=. *17* | *Sous-total* | |
+| 26.11.2017 |=. 7.5 | Affichage des trajets | <ul><li>Mise en place d'un accordéon pour l'affichage</li><li>Triage des trajets (via un tab JSON) d'abord par ville de départ-arrivée et ensuite par heure de départ</li><li>Passage du tableau d'informations JSON et enregistrement dans IDB</li><li>Mise à jour de la planification et test Lighthouse</li></ul>|
 | 22.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 9ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
 | 22.11.2017 |=. 2 | Utilisation d'IDB | <ul><li>Recherche de solution pour intégrer et utiliser IDB dans Vue</li><li>Utilisation de "vue-idb":https://github.com/ddgll/vue-idb</li><li>Mise en place du code permettant de sauvegarder les trajets et les afficher dans home</li></ul> |
 | 22.11.2017 |=. 2 | Snackbars et IndexedDB | <ul><li>Suite du travail avec les snackbars et services worker</li><li>Début des recherches pour utiliser IndexedDB dans Vue</li></ul> |
