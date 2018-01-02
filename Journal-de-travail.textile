@@ -1,5 +1,11 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *91.5* | *Total* | |
+|  |=. *93.5* | *Total* | |
+| *Sem. 1* |=. *1* | *Sous-total* | |
+| 02.01.2018 |=. 1 | Reprise en main du projet | <ul><li>Mise à jour du journal de travail</li><li>Mise à jour de la planification</li><li>Analyse de la documentation à produire</li></ul>|
+| *Sem. 50-52* |=. *0* | *Sous-total* | |
+| *Sem. 49* |=. *1* | *Sous-total* | |
+| 04.12.2017 |=. 1 | Mise au point sur l'avancée du projet | 10ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
+| *Sem. 48* |=. *0* | *Sous-total* | |
 | *Sem. 47* |=. *17* | *Sous-total* | |
 | 26.11.2017 |=. 7.5 | Affichage des trajets | <ul><li>Mise en place d'un accordéon pour l'affichage</li><li>Triage des trajets (via un tab JSON) d'abord par ville de départ-arrivée et ensuite par heure de départ</li><li>Passage du tableau d'informations JSON et enregistrement dans IDB</li><li>Mise à jour de la planification et test Lighthouse</li></ul>|
 | 22.11.2017 |=. 1 | Mise au point sur l'avancée du projet | 9ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Explications sur les problèmes rencontrés</li><li>Présentation de l'avancée</li><li>Discussions sur les prochaines étapes du projet</li></ul>|
