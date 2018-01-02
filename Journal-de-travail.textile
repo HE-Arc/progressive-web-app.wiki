@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *93.5* | *Total* | |
+|  |=. *99* | *Total* | |
 | *Sem. 1* |=. *1* | *Sous-total* | |
+| 02.01.2018 |=. 5.5 | Documentation | Reprise de l'écriture du rapport technique |
 | 02.01.2018 |=. 1 | Reprise en main du projet | <ul><li>Mise à jour du journal de travail</li><li>Mise à jour de la planification</li><li>Analyse de la documentation à produire</li></ul>|
 | *Sem. 50-52* |=. *0* | *Sous-total* | |
 | *Sem. 49* |=. *1* | *Sous-total* | |
