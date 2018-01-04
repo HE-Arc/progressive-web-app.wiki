@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *108.5* | *Total* | |
-| *Sem. 1* |=. *16* | *Sous-total* | |
+|  |=. *120.5* | *Total* | |
+| *Sem. 1* |=. *28* | *Sous-total* | |
+| 04.01.2018 |=. 12 | Mise à jour des trajets| <ul><li>Reprise en main du projet</li><li>Renseignement sur les possibilités au niveau des notifications</li><li>Mise à jour des trajets favoris au rechargement de la page</li><li>Interprétation et affichage des problèmes techniques sur les trajets</li><li>Tentative d'afficher la pertinence de l'information de manière ergonomique</li><li>Correction de certains problèmes mineurs</li></ul> |
 | 03.01.2018 |=. 9.5 | Documentation | Reprise de l'écriture du rapport technique |
 | 02.01.2018 |=. 5.5 | Documentation | Reprise de l'écriture du rapport technique |
 | 02.01.2018 |=. 1 | Reprise en main du projet | <ul><li>Mise à jour du journal de travail</li><li>Mise à jour de la planification</li><li>Analyse de la documentation à produire</li></ul>|
