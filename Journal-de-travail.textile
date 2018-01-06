@@ -1,7 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
 |  |=. *131* | *Total* | |
 | *Sem. 1* |=. *38.5* | *Sous-total* | |
-| 06.01.2018 |=. 2 | Tests navigateurs | Différents tests de l'application et de son fonctionnement sur mobile via Ngrok |
+| 06.01.2018 |=. 2 | Tests navigateurs | <ul><li>Différents tests de l'application et de son fonctionnement sur mobile via Ngrok</li><li>Test avec Google Lighthouse et recherches à propos des résultats obtenus</li></ul> |
 | 05.01.2018 |=. 8.5 | Mise à jour des trajets| <ul><li>Ajout d'un indicateur de mise à jour par trajet</li><li>Affichage de l'itinéraire de chaque trajet</li><li>Affichage des perturbations à chaque étape du trajet</li><li>Gestion de la situation sans réseau sur la page d'ajout</li><li>Gestion de la situation sans trajets encore ajoutés</li><li>Gestion de la situation sans JavaScript activé</li></ul> |
 | 04.01.2018 |=. 12 | Mise à jour des trajets| <ul><li>Reprise en main du projet</li><li>Renseignement sur les possibilités au niveau des notifications</li><li>Mise à jour des trajets favoris au rechargement de la page</li><li>Mise à jour modérée selon la proximité horaire du trajet</li><li>Interprétation et affichage des problèmes techniques sur les trajets</li><li>Tentative d'afficher la pertinence de l'information de manière ergonomique</li><li>Correction de certains problèmes mineurs</li></ul> |
 | 03.01.2018 |=. 9.5 | Documentation | Reprise de l'écriture du rapport technique |
