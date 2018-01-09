@@ -1,5 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *131* | *Total* | |
+|  |=. *136* | *Total* | |
+| *Sem. 2* |=. *5* | *Sous-total* | |
+| 09.01.2018 |=. 2.5 | Documentation | Écriture du rapport technique |
+| 08.01.2018 |=. 2.5 | Mise au point sur l'avancée du projet | 11ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Grosse mise au point sur le projet dans son ensemble</li><li>Présentation de l'avancée</li><li>Explications sur les problèmes rencontrés</li><li>Discussions sur les dernières étapes pour finaliser le projet</li></ul>|
 | *Sem. 1* |=. *38.5* | *Sous-total* | |
 | 06.01.2018 |=. 2 | Tests navigateurs | <ul><li>Différents tests de l'application et de son fonctionnement sur mobile via Ngrok</li><li>Test avec Google Lighthouse et recherches à propos des résultats obtenus</li></ul> |
 | 05.01.2018 |=. 8.5 | Mise à jour des trajets| <ul><li>Ajout d'un indicateur de mise à jour par trajet</li><li>Affichage de l'itinéraire de chaque trajet</li><li>Affichage des perturbations à chaque étape du trajet</li><li>Gestion de la situation sans réseau sur la page d'ajout</li><li>Gestion de la situation sans trajets encore ajoutés</li><li>Gestion de la situation sans JavaScript activé</li></ul> |
