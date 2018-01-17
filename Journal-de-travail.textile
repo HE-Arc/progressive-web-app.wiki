@@ -1,5 +1,9 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *143* | *Total* | |
+|  |=. *146* | *Total* | |
+| *Sem. 3* |=. *3* | *Sous-total* | |
+| 16.01.2018 |=. 2 | Documentation | Bilbiographie, sources et légendes |
+| 15.01.2018 |=. 1 | Mise au point sur la fin du projet | 12ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Discussions à propos du rapport</li><li>Notifications</li><li>Dernières modifications de l'application</li></ul>|
+| *Sem. 1* |=. *38.5* | *Sous-total* | |
 | *Sem. 2* |=. *12* | *Sous-total* | |
 | 13.01.2018 |=. 4.5 | Documentation | Écriture du rapport technique |
 | 10.01.2018 |=. 1.5 | Documentation | Écriture du rapport technique |
