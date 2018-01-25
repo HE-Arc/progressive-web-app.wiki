@@ -1,6 +1,8 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *150* | *Total* | |
-| *Sem. 4* |=. *4* | *Sous-total* | |
+|  |=. *153* | *Total* | |
+| *Sem. 4* |=. *7* | *Sous-total* | |
+| 25.01.2018 |=. 1 | Rendu | Préparation du dossier de rendu avec explications |
+| 25.01.2018 |=. 2 | Documentation | Finalisation et correction du rapport |
 | 23.01.2018 |=. 1.5 | Documentation | Modification Planification/Abstract/Annexes + Début présentation |
 | 22.01.2018 |=. 2 | Documentation | ReadMe d'installation |
 | 22.01.2018 |=. 0.5 | Mise au point sur la fin du projet | 13ème Séance hebdomadaire avec M. Grunenwald. <ul><li>Discussions à propos du rapport</li><li>Discussions à propos des délivrables</li></ul>|
