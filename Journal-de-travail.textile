@@ -1,6 +1,7 @@
 |_. Date |_. Temps (h) |_. Objectif |_. Activité |
-|  |=. *153* | *Total* | |
-| *Sem. 4* |=. *7* | *Sous-total* | |
+|  |=. *154* | *Total* | |
+| *Sem. 4* |=. *8* | *Sous-total* | |
+| 26.01.2018 |=. 1 | CSS | Media query pour affichage smartphone |
 | 25.01.2018 |=. 1 | Rendu | Préparation du dossier de rendu avec explications |
 | 25.01.2018 |=. 2 | Documentation | Finalisation et correction du rapport |
 | 23.01.2018 |=. 1.5 | Documentation | Modification Planification/Abstract/Annexes + Début présentation |
